@@ -12,7 +12,7 @@
 
         default_layer {
             bindings = <
-                &kp LEFT &kp DOWN &kp UP &kp RIGHT
+                &kp A &kp B &kp C &kp D
             >;
         };
     };
